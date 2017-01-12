@@ -11,7 +11,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
 ---
 
 * 打开 `FaceppDemo/FaceppDemo.xcworkspace` 项目文件；
-* 将已经打包好的人脸 SDK 的静态库(Obj-C)拷贝到 `FaceppDemo/FaceppDemo/MGFaceppSDK/` 目录下，并添加至项目中；
+* 将已经[打包好的人脸 SDK 的静态库](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)(Obj-C)拷贝到 `FaceppDemo/FaceppDemo/MGFaceppSDK/` 目录下，并添加至项目中；
 
 ![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_010.png)
 
