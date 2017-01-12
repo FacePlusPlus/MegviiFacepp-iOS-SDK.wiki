@@ -29,7 +29,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
 
 ![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_011.png)
 
-4. 配置 Xcode 开发者证书；
+4. 配置 Xcode 开发者证书
 ---
 
 根据你使用的 Xcode 版本，将开发者证书添加到项目中。
