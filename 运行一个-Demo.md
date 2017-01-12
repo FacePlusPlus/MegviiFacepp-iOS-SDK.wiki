@@ -1,0 +1,30 @@
+1. 下载 Demo 源码
+---
+
+如果你还没有下载过源码，可以运行以下命令下载 Demo 源码。
+
+```shell
+git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
+```
+
+2. 添加人脸 SDK 的静态库
+---
+
+* 打开 `FaceppDemo/FaceppDemo.xcworkspace` 项目文件；
+* 将已经打包好的人脸 SDK 的静态库(Obj-C)拷贝到 `FaceppDemo/FaceppDemo/MGFaceppSDK/` 目录下，并添加至项目中；
+
+![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_010.png)
+
+* 配置授权管理
+    * 【对于联网授权的 SDK】将编译打包好的[联网授权管理 SDK](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK)的静态库(Obj-C)拷贝到 `FaceppDemo/MGBaseKit/MegviiLicMgr-iOS-SDK` 目录下，并添加至项目中；
+    * 【对于非联网授权的 SDK】在 Xcode 中需将 `MGBaseKit` 工程下 `MegviiLicMgr-iOS-SDK/libMGLicMgrSDK-0.2.0.a` 文件从项目中删除；
+
+* 将 `FaceppDemo` 项目下的 `MGNetAccount_example.h` 文件重命名为 `MGNetAccount.h`
+    * 【对于联网授权的 SDK】 需要将 api_key 和 api_secret 填写到 `#define` 的字符串中；（api_key 和 api_secret 是 Face++ 云服务的服务使用凭证，可以在 [Face++ 网站的控制台](https://console.faceplusplus.com.cn/dashboard)中申请获得）；
+    * 【对于非联网授权的 SDK】 需要将 `#define MG_USE_ONLIE_AUTH 1` 修改为 `#define MG_USE_ONLINE_AUTH 0`；
+    * 在完成上述修改后，将 `#error ...` 这一行删掉，以保证可以正常编译；
+
+![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_011.png)
+
+* 配置 Xcode 开发者证书；
+* 至此 Demo 项目已经配置完成，接下来只需真机运行就可以看到效果了。
