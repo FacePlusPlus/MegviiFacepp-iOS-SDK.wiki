@@ -15,7 +15,10 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
 
 ![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_010.png)
 
-* 配置授权管理
+3. 配置授权管理
+---
+
+* 添加授权管理 SDK
     * 【对于联网授权的 SDK】将编译打包好的[联网授权管理 SDK](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK)的静态库(Obj-C)拷贝到 `FaceppDemo/MGBaseKit/MegviiLicMgr-iOS-SDK` 目录下，并添加至项目中；
     * 【对于非联网授权的 SDK】在 Xcode 中需将 `MGBaseKit` 工程下 `MegviiLicMgr-iOS-SDK/libMGLicMgrSDK-0.2.0.a` 文件从项目中删除；
 
@@ -26,5 +29,12 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
 
 ![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_011.png)
 
-* 配置 Xcode 开发者证书；
-* 至此 Demo 项目已经配置完成，接下来只需真机运行就可以看到效果了。
+4. 配置 Xcode 开发者证书；
+---
+
+根据你使用的 Xcode 版本，将开发者证书添加到项目中。
+
+5. 运行 Demo
+---
+
+至此 Demo 项目已经配置完成，接下来只需真机运行就可以看到效果了。
