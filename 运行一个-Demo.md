@@ -23,7 +23,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
     * 【对于非联网授权的 SDK】在 Xcode 中需将 `MGBaseKit` 工程下 `MegviiLicMgr-iOS-SDK/libMGLicMgrSDK-0.2.0.a` 文件从项目中删除；
 
 * 将 `FaceppDemo` 项目下的 `MGNetAccount_example.h` 文件重命名为 `MGNetAccount.h`
-    * 【对于联网授权的 SDK】 需要将 api_key 和 api_secret 填写到 `#define` 的字符串中；（api_key 和 api_secret 是 Face++ 云服务的服务使用凭证，可以在 [Face++ 网站的控制台](https://console.faceplusplus.com.cn/dashboard)中申请获得）；
+    * 【对于联网授权的 SDK】 需要将 api_key 和 api_secret 填写到 `#define` 的字符串中；（api_key 和 api_secret 是 Face++ 云服务的服务使用凭证，可以在 [Face++ 网站的控制台](https://console.faceplusplus.com.cn/dashboard)中申请获得，你也可以[查看教程](https://console.faceplusplus.com.cn/documents/5671789)学习如何申请 api_key 和 api_secret）；
     * 【对于非联网授权的 SDK】 需要将 `#define MG_USE_ONLIE_AUTH 1` 修改为 `#define MG_USE_ONLINE_AUTH 0`；
     * 在完成上述修改后，将 `#error ...` 这一行删掉，以保证可以正常编译；
 
