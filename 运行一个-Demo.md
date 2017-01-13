@@ -45,3 +45,10 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
 ---
 
 至此 Demo 项目已经配置完成，接下来只需真机运行就可以看到效果了。
+
+![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_013.jpg)
+
+7. 下一步
+---
+
+恭喜你已经完成了入门教程，接下来你可以进一步学习 [Face++ iOS SDK 的 API](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/Facepp-iOS-API) 接口，更好的使用我们提供的人脸算法来进行开发，为你的 APP 添加智能的 AI。
