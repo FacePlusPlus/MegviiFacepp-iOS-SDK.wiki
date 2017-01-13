@@ -46,7 +46,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
 
 至此 Demo 项目已经配置完成，接下来只需真机运行就可以看到效果了。
 
-![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_013.jpg)
+![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_013.png)
 
 7. 下一步
 ---
