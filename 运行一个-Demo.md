@@ -13,7 +13,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
 * 打开 `FaceppDemo/FaceppDemo.xcworkspace` 项目文件；
 * 将已经[打包好的人脸 SDK 的静态库](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)（包括头文件、模型、静态库）拷贝到 `FaceppDemo/FaceppDemo/MGFaceppSDK/` 目录下，并添加至项目中；
 
-![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_010.png)
+![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_010.png)
 
 3. 配置授权管理
 ---
@@ -27,14 +27,14 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
     * 【对于非联网授权的 SDK】 需要将 `#define MG_USE_ONLIE_AUTH 1` 修改为 `#define MG_USE_ONLINE_AUTH 0`；
     * 在完成上述修改后，将 `#error ...` 这一行删掉，以保证可以正常编译；
 
-![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_011.png)
+![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_011.png)
 
 4. 配置 Bundle ID
 ---
 
 将项目中的 bundle-id，修改为与你在官网上设置的相同。如果你不会在官网上配置 bundle-id，可以[查看教程](https://console.faceplusplus.com.cn/documents/5671789)。
 
-![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_012.jpg)
+![配置 Bundle ID](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_012.jpg)
 
 5. 配置 Xcode 开发者证书
 ---
@@ -46,7 +46,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
 
 至此 Demo 项目已经配置完成，接下来只需真机运行就可以看到效果了。
 
-![下载 Face++ 人脸 SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_013.png)
+![运行 Demo](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_013.png)
 
 7. 下一步
 ---
