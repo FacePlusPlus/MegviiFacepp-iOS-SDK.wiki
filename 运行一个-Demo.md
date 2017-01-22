@@ -11,7 +11,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
 ---
 
 * 打开 `FaceppDemo/FaceppDemo.xcworkspace` 项目文件；
-* 将已经[打包好的人脸 SDK 的静态库](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)（包括头文件、模型、静态库）拷贝到 `FaceppDemo/FaceppDemo/MGFaceppSDK/` 目录下，并添加至项目中；(注：在官网下载的 SDK 包中也包含了已经编译好的**人脸 SDK 的静态库**，你也可以选择直接使)
+* 将已经[打包好的人脸 SDK 的静态库](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)（包括头文件、模型、静态库）拷贝到 `FaceppDemo/FaceppDemo/MGFaceppSDK/` 目录下，并添加至项目中；(_注：在官网下载的 SDK 包中也包含了已经编译好的**人脸 SDK 的静态库**，你也可以选择直接使_)
 
 ![Face++ 项目配置](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_010.png)
 
@@ -19,7 +19,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
 ---
 
 * 添加授权管理 SDK
-    * 【对于联网授权的 SDK】将编译打包好的[联网授权管理 SDK](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK)的静态库（包括头文件、模型、静态库）拷贝到 `FaceppDemo/MGBaseKit/MegviiLicMgr-iOS-SDK` 目录下，并添加至项目中；(注：在官网下载的 SDK 包中也包含了已经编译好的**联网授权管理 SDK**，你也可以选择直接使)
+    * 【对于联网授权的 SDK】将编译打包好的[联网授权管理 SDK](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK)的静态库（包括头文件、模型、静态库）拷贝到 `FaceppDemo/MGBaseKit/MegviiLicMgr-iOS-SDK` 目录下，并添加至项目中；(_注：在官网下载的 SDK 包中也包含了已经编译好的**联网授权管理 SDK**，你也可以选择直接使_)
     * 【对于非联网授权的 SDK】在 Xcode 中需将 `MGBaseKit` 工程下 `MegviiLicMgr-iOS-SDK/libMGLicMgrSDK-0.2.0.a` 文件从项目中删除；
 
 * 将 `FaceppDemo` 项目下的 `MGNetAccount_example.h` 文件重命名为 `MGNetAccount.h`
