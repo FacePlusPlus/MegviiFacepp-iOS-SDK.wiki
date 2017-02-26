@@ -9,7 +9,7 @@ git clone https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK.git
 ---
 
 * Open `FaceppDemo/FaceppDemo.xcworkspace` project file;
-* Copy the [compiled Face SDK static library](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8) (including header file, model, static library) to `FaceppDemo/FaceppDemo/MGFaceppSDK/`, and add into the project; (The SDK downloaded from Face++ website contains compiled **Face SDK static library**, which you can directly use)
+* Copy the [compiled Face SDK static library](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Get-Started) (including header file, model, static library) to `FaceppDemo/FaceppDemo/MGFaceppSDK/`, and add into the project; (The SDK downloaded from Face++ website contains compiled **Face SDK static library**, which you can directly use)
 
 ![Face++ configure](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_010.png)
 
@@ -50,4 +50,4 @@ You have set the demo project properly, now you can run demo app on your device.
 7. Next Step
 ---
 
-Congratulations! You've finished this tutorial. You can refer to [Face++ iOS SDK API](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/Facepp-iOS-API), to learn more about how to use Face++ algorithms to power your applications.
+Congratulations! You've finished this tutorial. You can refer to [Face++ iOS SDK API](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Facepp-iOS-API), to learn more about how to use Face++ algorithms to power your applications.
