@@ -12,9 +12,7 @@ Note: if you are not using the latest version, please find corresponding version
 
 Please create an account on [Face++ website](https://www.faceplusplus.com/), and download iOS SDK (Online Licensing version) from the console. (For Offline Licensing version, please contact our sales: business@faceplusplus.com)
 
-![Download Face++ Face SDK](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_001.png)
-
-Note: in the SDK downloaded from Face++ webiste, a compiled static library has already been included. You can skip the steps below, and refer to [Deploy a Demo](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%BF%90%E8%A1%8C%E4%B8%80%E4%B8%AA-Demo) for how to use this SDK to build a simple app with face detection features.
+Note: in the SDK downloaded from Face++ webiste, a compiled static library has already been included. You can skip the steps below, and refer to [Deploy a Demo](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Deploy-a-Demo) for how to use this SDK to build a simple app with face detection features.
 
 3. Import Static Library
 ---
@@ -55,4 +53,4 @@ You have tested our SDK on your device, now you can export SDK in order to integ
 5. Next Step
 ---
 
-* After compiling a static library, you can refer to [Deploy a Demo](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%BF%90%E8%A1%8C%E4%B8%80%E4%B8%AA-Demo) for how to use this SDK to build a simple app with face detection features.
+* After compiling a static library, you can refer to [Deploy a Demo](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Deploy-a-Demo) for how to use this SDK to build a simple app with face detection features.
