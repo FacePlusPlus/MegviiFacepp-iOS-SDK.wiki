@@ -38,7 +38,7 @@ Note: in the SDK downloaded from Face++ webiste, a compiled static library has a
 
 ![SDKTest run](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/img_005.png)
 
-* This output indicates that test run successfully. (For Online Licensing SDK users, you have to compile Licensing Manager SDK before you can use Face++ facial recognition. Please continue to complete the following steps, and then turn to [Licensing Manager SDK guide](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%E7%AE%80%E4%BB%8B) for how to compile Licensing Manager SDK)
+* This output indicates that test run successfully. (For Online Licensing SDK users, you have to compile Licensing Manager SDK before you can use Face++ facial recognition. Please continue to complete the following steps, and then turn to [Licensing Manager SDK guide](https://github.com/FacePlusPlus/MegviiLicMgr-iOS-SDK/wiki/%5BEN%5D-Overview) for how to compile Licensing Manager SDK)
 
 4. Export Static Library
 ---
