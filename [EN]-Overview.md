@@ -1,5 +1,5 @@
-1. About Megvii-Facepp iOS SDK Project
-===
+1.About Megvii-Facepp iOS SDK Project
+---
 
 * This project is an wrapper of [Face++](https://www.faceplusplus.com/) Face SDK, offering a set of application interfaces for armv7, arm7s, arm64 processor devices;
 * Project source code is also provided here, in order to facilitate the development and integration with Face++ Face SDK;
