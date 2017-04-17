@@ -19,7 +19,7 @@
 * Online Licensing version can be accessed from Face++ website after you create an account and purchase licenses;
 * Offline Licensing version provides more facial recognition features. For more information, please contact our sales. (business@faceplusplus.com)
 
-## 5.Start Using SDK
+## 5. Start Using SDK
 
 * Please turn to [Get Started](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Get-Started) for how to compile an Obj-C library with the source code;
 * After that, you can [deploy a demo](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Deploy-a-Demo) to learn more about Face++ Face SDK.
