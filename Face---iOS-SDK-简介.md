@@ -7,19 +7,18 @@
 ## 2. 适用对象
 
 * 本项目提供的 SDK 接口需要使用者有一定的 iOS 编程基础，了解面向对象概念，有一定的SDK集成经验。
-* 如果在 SDK 的开发和使用中遇到问题，欢迎加入 Face++ 讨论群与诸多高手一同探讨（QQ群:152169097）。
+* 如果在 SDK 的开发和使用中遇到问题，欢迎加入 Face++ 讨论群与诸多高手一同探讨（QQ群: 511492580）。
 
 ## 3. SDK 兼容性
 
 * 本 SDK 适用于 iOS8 及以上版本；
 * 推荐在 iPhone 4s 或更高版本的 iPhone 手机上运行，以获得最佳体验。
 
-## 4. [联网授权版本](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83%E4%B8%8E%E9%9D%9E%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83) 及 [离线授权版本](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83%E4%B8%8E%E9%9D%9E%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83) SDK
+## 4. [联网授权版本](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83%E4%B8%8E%E7%A6%BB%E7%BA%BF%E6%8E%88%E6%9D%83) 及 [离线授权版本](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83%E4%B8%8E%E7%A6%BB%E7%BA%BF%E6%8E%88%E6%9D%83) SDK
 
 * 联网授权版本可以自助在 Face++ 官网注册后下载试用、购买授权。
 * 如需获取离线授权版本，可以联系 Face++ 官方客服（商务合作:business-mc@megvii.com）咨询详情。
 
 ## 5. 开始使用 SDK
 
-* 您可以选择 [开始使用](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8) 来学习如何使用源代码编译出一个 Obj-C 接口的 Face++ 人脸静态库；
-* 在完成静态库的编译后，您可以选择 [运行一个 Demo](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%BF%90%E8%A1%8C%E4%B8%80%E4%B8%AA-Demo) 进一步的学习 Face++ 人脸 SDK 的运行和使用。
+* 您可以选择 [运行Demo](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%BF%90%E8%A1%8CDemo&%E8%AF%95%E7%94%A8SDK) 来学习 Face++ 人脸 SDK 的运行和使用。
