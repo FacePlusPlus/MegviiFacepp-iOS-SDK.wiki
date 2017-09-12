@@ -8,6 +8,7 @@
 ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963100854673/14963132043008.jpg)
 
 * 正式版
+  
   使用正式联网授权版本请提前购买好授权次数[点击购买人脸关键点SDK](https://www.faceplusplus.com.cn/purchase-licenses/)
 
 * SDK解压后目录结构为
