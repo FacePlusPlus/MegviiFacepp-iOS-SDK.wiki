@@ -29,11 +29,13 @@
 
 ### 获取apikey 和 apisecret
 
+[点击创建APIKey](https://console.faceplusplus.com.cn/app/apikey/create)
+
 * 创建`APIKey` 和 `APISecret`
 ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963100854673/14966334479154.jpg)
 
 * 绑定bundleID,这个bundleID 要与你demo或者项目里的bundleID一致,可以创建多个bunleID.
-
+ [点击创建bundleID](https://console.faceplusplus.com.cn/app/bundle/create)
 ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963100854673/14966335114648.jpg)
 
 * 怎么复制`APIkey` 和 `APIsecret`
