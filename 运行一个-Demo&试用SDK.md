@@ -21,7 +21,7 @@
 
 * 下载地址: <https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/tree/0.4.7-onlineauth>
 
-* 选择对应的版本,后缀名为<font color=red size=4>onlineauth</font>的分支,版本与**第一步**的对应
+* 选择对应的版本,后缀名为<font color=red size=4>onlineauth</font>的分支,版本与**第一步**的版本对应
 ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963100854673/14963135267182.jpg)
 
 * 下载代码（注意不要下载错了）
