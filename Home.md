@@ -6,7 +6,7 @@
 * [Face++ iOS SDK 简介](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/Face---iOS-SDK-%E7%AE%80%E4%BB%8B)
     * [联网授权与离线授权](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83%E4%B8%8E%E7%A6%BB%E7%BA%BF%E6%8E%88%E6%9D%83)
 * [Release List](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/releases)
-//[开始使用](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
+// [开始使用](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E5%BC%80%E5%A7%8B%E4%BD%BF%E7%94%A8)
 * [运行Demo&试用SDK](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%BF%90%E8%A1%8CDemo&%E8%AF%95%E7%94%A8SDK)
 * [SDK相关的类](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/Facepp-iOS-API)
 
