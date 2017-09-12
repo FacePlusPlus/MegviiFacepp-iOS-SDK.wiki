@@ -38,7 +38,7 @@
  
 [点击创建bundleID](https://console.faceplusplus.com.cn/app/bundle/create)
 
-![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963100854673/14966335114648.jpg)
+  ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963100854673/14966335114648.jpg)
 
 * 怎么复制`APIkey` 和 `APIsecret`
   ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963100854673/14966338280725.jpg)
