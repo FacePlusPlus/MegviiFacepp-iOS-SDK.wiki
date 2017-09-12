@@ -1,13 +1,12 @@
 ## 1. Megvii-Facepp iOS SDK 项目简介
 
-* 本项目对 [Face++](https://www.faceplusplus.com.cn/) 人脸 SDK 进行了封装，是一套基于armv7、armv7s、arm64处理器设备的应用程序接口；
+* 这个是人脸关键点SDK的Demo，具有一定的参考意义。使用人脸关键点 SDK，您的应用可以在移动设备上运行 Face++ 人脸检测算法。基于人脸关键点SDK，可以轻松实现人脸检测，人脸关键点检测，人脸追踪等能力。
 * 项目提供了 project 源码，方便集成开发 Face++ 人脸 SDK，也便于开发者在此基础上做出修改；
-* Face++ 人脸 SDK 为 C 接口的 SDK，封装后的 SDK 为 Objective-C 接口，方便 iOS 开发者集成和使用。
+* Face++ 人脸关键点SDK 提供了 Objective-C 接口，方便 iOS 开发者集成和使用。
 
 ## 2. 适用对象
 
-* 本项目提供的 SDK 接口需要使用者有一定的 iOS 编程基础，了解面向对象概念，并且对 iOS 静态库打包有了解；
-* 开发者也可以在本 Git Repo 的 release 版本中找到已经编译好的 [联网授权版本](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83%E4%B8%8E%E9%9D%9E%E8%81%94%E7%BD%91%E6%8E%88%E6%9D%83) SDK 的静态库。请注意，必须在官网注册账号并购买授权后，才能使用联网授权版本 SDK；
+* 本项目提供的 SDK 接口需要使用者有一定的 iOS 编程基础，了解面向对象概念，有一定的SDK集成经验。
 * 如果在 SDK 的开发和使用中遇到问题，欢迎加入 Face++ 讨论群与诸多高手一同探讨（QQ群:152169097）。
 
 ## 3. SDK 兼容性
