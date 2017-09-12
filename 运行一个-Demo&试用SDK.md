@@ -1,5 +1,7 @@
 如果使用中有任何问题，欢迎加入QQ群：`511492580`
-###第一步 : 获取SDK并解压
+
+### 第一步 : 获取SDK并解压
+
 *  试用版:
   
   备注: 试用版每天仅能授权5次,每次授权时间为24小时,每台设备授权成功后当天无需重复授权,超出5次后新设备将不能授权.卸载后重新安装属于重新授权,计算授权次数.
@@ -14,7 +16,8 @@
 注意上面两个文件的版本号,比如这里的是<font color=red size=4>0.4.7版本</font>,下一步会用到
 
 
-###第二步 从Github下载demo
+### 第二步 从Github下载demo
+
 * 下载地址: <https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/tree/0.4.7-onlineauth>
 
 * 选择对应的版本,后缀名为<font color=red size=4>onlineauth</font>的分支,版本与**第一步**的对应
@@ -23,7 +26,8 @@
 * 下载代码（注意不要下载错了）
 ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963100854673/14963135695295.jpg)
 
-###获取apikey 和 apisecret
+### 获取apikey 和 apisecret
+
 * 创建`APIKey` 和 `APISecret`
 ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963100854673/14966334479154.jpg)
 
@@ -36,17 +40,18 @@
 
  ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963100854673/14966420888751.jpg)
 
-###第三步 配置相关文件
+### 第三步 配置相关文件
+
 * 打开`FaceppDemo` 下的 `FaceppDemo.xcworkspace` 工程文件,<font color=red size=4>注意别打开错了</font>
 ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14919893808914/14920511579675.jpg)
 
 * 创建`MGNetAccount.h`文件,并添加内容如下:
   
   ```
-   #define MG_USE_ONLINE_AUTH 1
-
+    #define MG_USE_ONLINE_AUTH 1
     #define MG_LICENSE_KEY       @"xxxxx"  //你的appkey,官网注册
     #define MG_LICENSE_SECRET    @"xxxxx"  //你的secret,官网注册
+
   ```
   
 * 删除`libMGFacepp-0.4.7.a` 和 `megviifacepp_0_4_7_model`这两个显示红色的文件,并将<font color=red size=4>第一步</font>获取的这两个文件拖入相应位置.
@@ -70,13 +75,13 @@
   ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963100854673/14966322211256.jpg)
 
 
-###注意事项:
+### 注意事项:
 
 * 必须真机测试,模拟器会报错
 *  <font color=red size=4>model文件必须是官网下载的,其他途径的SDK可能不匹配,引起程序崩溃.</font>
 * 必须严格按照本文档处理,包括demo的下载地址,SDK的来源,SDK的集成,否则demo无法运行
 
-###常见问题:
+### 常见问题:
 ####  0.4.7 版本问题
   使用图片测试可以检测出人脸关键点信息。
   使用视频流却检测无法检测人脸信息
@@ -89,10 +94,6 @@
     MGFppDetectionModeTracking
     MGFppDetectionModeTrackingSmooth
     
-
-####报错信息如下图:关键字:
-
-
 #### 问题一: 报错信息如下:
 
 ```
@@ -111,7 +112,7 @@
  <font color=red size=4>.a文件</font>拖错了,再看看是这个`libMGFacepp-0.4.x.a`文件
 
 
-####问题三:  控制台报错信息如下:
+#### 问题三:  控制台报错信息如下:
   
   ```
   FaceppDemo[13531:3601558] [initWithModel:] 初始化失败，无法读取 modelData，请检查！ 
