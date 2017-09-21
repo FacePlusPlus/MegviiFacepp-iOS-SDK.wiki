@@ -3,7 +3,7 @@
 
 Note: there are only 5 licenses per day for trial version, the licensed time is 24 hours, which means you cannot get license for more devices after the fifth device. Uninstall and reinstall is considered a new license, which will be counted.
 
-![](media/14968245379235/14968254851266.jpg)
+![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/14968245379235/14968254851266.jpg)
 
 * The uncompressed SDK directory would be like
 
