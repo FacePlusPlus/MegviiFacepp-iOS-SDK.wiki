@@ -14,6 +14,5 @@ Wiki [English]
 * [Overview](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Overview)
     * [Online & Offline Licensing](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Online-&-Offline-Licensing)
 * [Release List](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/releases)
-* [Get Started](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Get-Started)
-* [Deploy a Demo](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Deploy-a-Demo)
+* [Run the Demo](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Deploy-a-Demo)
 * [Face++ iOS API](https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/wiki/%5BEN%5D-Facepp-iOS-API)
