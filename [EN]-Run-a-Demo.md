@@ -72,3 +72,5 @@ Note that the version for the two files above (for example, here we have <font c
  ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_EN/14963100854673/14966322211256.jpg)
 
 * Get Started!
+
+If have any problem please contact us by sending email to support-mc@megvii.com
