@@ -2,7 +2,7 @@
 
 备注: 试用版每天仅能授权5次,每次授权时间为24小时,每台设备授权成功后当天无需重复授权,超出5次后新设备将不能授权.卸载后重新安装属于重新授权,计算授权次数.
 
-### 第一步 从Github下载demo
+### 从Github下载demo
 
 * 下载地址: <https://github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/tree/master>
 
