@@ -31,15 +31,15 @@
 * 必须将bundleId更新为 API Key绑定的bundleId
 
 ### 常见问题:
-####  0.4.7 版本问题
-  使用图片测试可以检测出人脸关键点信息。
+####  0.5.2 版本问题
   使用视频流却检测无法检测人脸信息
   
   * 解决方案如下:
   ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14919893808914/14948362590842.jpg)
 
-可选模式如下(图中用的是MGFppDetectionModeTrackingSmooth): 
-    MGFppDetectionModeNormal
-    MGFppDetectionModeTracking
-    MGFppDetectionModeTrackingSmooth
+可选模式如下: 
+    MGFppDetectionModeDetect, // 检测图片
+    MGFppDetectionModeTrackingFast, // 检测视频流
+    MGFppDetectionModeTrackingRobust, // 检测视频流
+    MGFppDetectionModeTrackRect, // 检测视频流，只出人脸框
     
