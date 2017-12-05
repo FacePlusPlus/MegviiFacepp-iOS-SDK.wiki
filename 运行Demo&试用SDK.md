@@ -38,8 +38,8 @@
   ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14919893808914/14948362590842.jpg)
 
 可选模式如下: 
-    * MGFppDetectionModeDetect, // 检测图片
-    * MGFppDetectionModeTrackingFast, // 检测视频流
-    * MGFppDetectionModeTrackingRobust, // 检测视频流
-    * MGFppDetectionModeTrackRect, // 检测视频流，只出人脸框
+* MGFppDetectionModeDetect, // 检测图片
+* MGFppDetectionModeTrackingFast, // 检测视频流
+* MGFppDetectionModeTrackingRobust, // 检测视频流
+* MGFppDetectionModeTrackRect, // 检测视频流，只出人脸框
     
