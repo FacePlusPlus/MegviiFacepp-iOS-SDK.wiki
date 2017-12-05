@@ -35,7 +35,7 @@
   使用视频流却检测无法检测人脸信息
   
   * 解决方案如下:
-  ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14919893808914/14948362590842.jpg)
+  ![](https://github.com/FacePlusPlus/Document-Resource/blob/master/MegviiFacepp/img/img_init.png)
 
 可选模式如下: 
 * MGFppDetectionModeDetect, // 检测图片
