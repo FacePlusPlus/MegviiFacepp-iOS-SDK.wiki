@@ -34,7 +34,7 @@
 
 * That’s all for the configuration
 
- ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_EN/14963100854673/14966322211256.jpg)
+ ![](https://github.com/FacePlusPlus/Document-Resource/blob/master/MegviiFacepp/img/img_apiKey.png)
 
 * Get Started!
 
