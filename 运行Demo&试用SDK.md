@@ -32,7 +32,7 @@
 
 ### 常见问题:
 ####  0.5.2 版本问题
-  使用视频流却检测无法检测人脸信息,检测视频流需要设置检测模式
+  使用视频流却无法检测人脸信息，原因：检测视频流需要设置检测模式
   
   * 解决方案如下:
   ![](https://github.com/FacePlusPlus/Document-Resource/blob/master/MegviiFacepp/img/img_init.png)
