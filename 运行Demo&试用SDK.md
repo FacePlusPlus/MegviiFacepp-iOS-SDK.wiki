@@ -32,14 +32,14 @@
 
 ### 常见问题:
 ####  0.5.2 版本问题
-  使用视频流却检测无法检测人脸信息
+  使用视频流却检测无法检测人脸信息,检测视频流需要设置检测模式
   
   * 解决方案如下:
   ![](https://github.com/FacePlusPlus/Document-Resource/blob/master/MegviiFacepp/img/img_init.png)
 
 可选模式如下: 
 * MGFppDetectionModeDetect, // 检测图片
-* MGFppDetectionModeTrackingFast, // 检测视频流
-* MGFppDetectionModeTrackingRobust, // 检测视频流
+* MGFppDetectionModeTrackingFast, // 检测视频流，快速版
+* MGFppDetectionModeTrackingRobust, // 检测视频流，精准版
 * MGFppDetectionModeTrackRect, // 检测视频流，只出人脸框
     
