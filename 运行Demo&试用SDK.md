@@ -16,7 +16,7 @@ APIKey有正式版和试用版之分，如果是调研SDK建议创建试用的�
 
 * 下载SDK
     
- * 下载地址一：<https://codeload.github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/zip/0.4.7-onlineauth>
+ * 下载地址一：<https://codeload.github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/zip/master>
    
  * 下载地址二：<https://console.faceplusplus.com.cn/service/face/intro>
   
