@@ -16,11 +16,12 @@
 #define MG_LICENSE_SECRET    @"xxxxx"  //your apisecret
 ```
 * Add the bundleID of your project to your accout:  <https://console.faceplusplus.com/app/bundle/create>  (Keep the bundleID of your project in the list:<https://console.faceplusplus.com/app/bundle/list>)
+* Modify the parameter
+
+![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_EN/14968245379235/15136738035751.jpg)
+
 * Run
 
 Discuss: There are only 5 licenses per day for trial/free version, the time of a license time is 24 hours.If you get a error `DAILY_QUOTA_EXCEEDED` ,it indicates you have used all of the five licenses,please remove your current apikey and create a new one.
 
 
-
-
-If have any problem please contact us by sending email to support-mc@megvii.com
