@@ -1,41 +1,26 @@
-## How to run the Demo
+## Get Started
 
-### Acquire appkey and appsecret
-* Create `APIKey` and `APISecret`
+* Register an account:  <https://console.faceplusplus.com/register>
+* Create a free key and secert: <https://console.faceplusplus.com/app/apikey/create>
+* Download the Demo&SDK from <https://codeload.github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/zip/master>
+* Open `FaceppDemo.xcworkspace`  under the folder `FaceppDemo`, <font color=red size=4>Do not open MGFacepp.xcworkspace</font>
 
-![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_EN/14968245379235/14968284922163.jpg)
-
-
-* Bind bundleID, this bundleID has to be identical to the bundleID in the demo or in your projects.
-
-![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_EN/14968245379235/14968285790293.jpg)
-
-
-* How to copy `APIkey` and `APIsecret`
-
-![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_EN/14968245379235/14968288274352.jpg)
-
-![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_EN/14968245379235/14968288578594.jpg)
-
-
-###Step Three: configure files
-* Open file `FaceppDemo.xcworkspace`  under  `FaceppDemo`, <font color=red size=4>be careful don’t open the wrong one.</font>
 ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_EN/14968245379235/14969068066438.jpg)
 
-* Create file `MGNetAccount.h`, and add the following contents:
+* Create a file named `MGNetAccount.h` if not exist, and copy your `apikey` and `apisecret` like this:
 
 ```
 #define MG_USE_ONLINE_AUTH 1
 
-#define MG_LICENSE_KEY       @"xxxxx"  //your APIkey
-#define MG_LICENSE_SECRET    @"xxxxx"  //your APIsecret
+#define MG_LICENSE_KEY       @"xxxxx"  //your apikey
+#define MG_LICENSE_SECRET    @"xxxxx"  //your apisecret
 ```
+* Add the bundleID of your project to your accout:  <https://console.faceplusplus.com/app/bundle/create>  (Keep the bundleID of your project in the list:<https://console.faceplusplus.com/app/bundle/list>)
+* Run
+
+Discuss: There are only 5 licenses per day for trial/free version, the time of a license time is 24 hours.If you get a error `DAILY_QUOTA_EXCEEDED` ,it indicates you have used all of the five licenses,please remove your current apikey and create a new one.
 
 
-* That’s all for the configuration
 
- ![](https://github.com/FacePlusPlus/Document-Resource/blob/master/MegviiFacepp/img/img_apiKey.png)
-
-* Get Started!
 
 If have any problem please contact us by sending email to support-mc@megvii.com
