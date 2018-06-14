@@ -1,110 +1,162 @@
-### 这个SDK的功能是什么 ?
-这个SDK是用来检测图片和视频流里面的人脸，并获取人脸关键点。
+# iOS_人脸检测_联网授权V3版_运行Demo
 
-### 如何运行Demo
+## SDK简介
+这个SDK是用来检测图片和视频流里面的人脸，并获取人脸关键点关键点坐标。
 
-#### 准备工作
+## 运行Demo
+
+### 准备工作
+
 * 注册官方账号：<https://console.faceplusplus.com.cn/register>
-* 创建APIKey：<https://console.faceplusplus.com.cn/app/apikey/create> 
+* 创建APIKey：<https://console.faceplusplus.com.cn/app/apikey/create>
   
-APIKey有正式版和试用版之分，如果是调研SDK建议创建试用的即可。正式上线请用正式的apikey（正式版和试用版的详细区别请看文章末尾）
+APIKey有试用版和正式版:
+
+* 体验SDK请创建创建试用的APIKey
+* 正式上线请创建正式的APIKey, 正式APIKey使用前需要先购买次数包[点击购买](https://www.faceplusplus.com.cn/purchase-licenses-v3/)
 
 ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15105671813361.jpg)
       
-创建完成
+创建APIKey完成,可以在[点击这里](https://console.faceplusplus.com.cn/app/apikey/list)查看已创建的APIKey
+
 ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15114311083482.jpg)
 
-* 下载SDK
-    
- * 下载地址一：<https://codeload.github.com/FacePlusPlus/MegviiFacepp-iOS-SDK/zip/master>
+* 复制APIKey和APISecret
    
- * 下载地址二：<https://console.faceplusplus.com.cn/service/face/intro>
-  
-![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14963132043008.jpg)
+   * 点击查看按钮
+     ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15280832365248.jpg)
 
-* 在官网添加项目(Demo)的 bundleID，项目（Demo）里面的bundleID和这个需要保持一致，可以创建多个bundleID。添加地址：<https://console.faceplusplus.com.cn/app/bundle/create>
+  * 点击复制按钮
+    ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15280832845740.jpg)
 
-![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15114324672972.jpg)
+### 下载SDK
+    
+* SDK下载地址：<https://console.faceplusplus.com.cn/service/auth3/intro>
 
-#### 配置相关文件
+  ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15281654428654.jpg) 
+
+### 配置相关文件
 * 打开`FaceppDemo` 下的 `FaceppDemo.xcworkspace` 工程文件,<font color=red size=4>注意别打开错了</font>
 ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15114318154198.jpg)
 
 
 * 填写APIKey和APISecret
 
-    打开`MGNetAccount.h`文件,如果没有请自行创建，并添加内容如下:
+    打开`MGNetAccount.h`文件,如果没有请手动创建，并添加内容如下:
   
   ```
-   #define MG_USE_ONLINE_AUTH 1
-
     #define MG_LICENSE_KEY       @"xxxxx"  //填写你的APIKey
     #define MG_LICENSE_SECRET    @"xxxxx"  //填写你的APISecret
-  
   ```
+* 配置授权时长
+  打开`MGFaceLicenseHandle.m`文件,修改第62行的`apiDuration`参数, <font color=red>试用APIKey只能填写 1, 正式的APIKey只能填写365</font>,填写错误则不会授权成功
+  ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15281675890224.jpg)
 
-* 修改项目的bunldeID
+    
+### 编译运行
+请使用<font color=red size=4>真机</font>编译运行，不支持模拟器运行。运行成功后效果如下:
 
-确保项目的bunldeID和之前在官网填写的保持一致
+![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15253155454338.jpg)
 
-![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15114322964360.jpg)
-
-#### 编译运行
-请使用<font color=red size=4>真机</font>编译运行，不支持模拟器运行。
 
 ***
 
-### 常见问题&技术支持:
+## 常见问题
 
-##### 问题一：报错信息如下：
-![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15118534332348.jpg)
+### 授权逻辑和次数计算规则
 
-```
-解决方案：SDK不支持模拟器运行，请用真机调试运行
-```
-##### 问题二：报错信息如下： 
-报错信息：`AUTHENTICATION_ERROR`
+调用人脸检测前,请确保联网授权成功,联网授权代码:
 
 ```
-解决方案：APIKey或者APISecret不正确，请按照下图方式拷贝：
+        [MGFaceLicenseHandle licenseForNetwokrFinish:^(bool License, NSDate *sdkDate) {
+            if (!License) {
+                NSLog(@"联网授权失败 ！！！");
+            } else {
+                NSLog(@"联网授权成功");
+            }
+        }];
 ```
+
+* 授权成功后本地会做缓存处理,再次调用该接口,内部先判断本地缓存是否在有效期内,如果在有效期内,则不会再次发起联网请求,如果不在有效期内,则会发起联网授权请求,成功后缓存在本地
+
+* 计算次数的标准是,是否发起了联网授权的请求,通过上面代码调用授权,用户无需关心内部具体逻辑,在有效期内不会重复发起联网授权请求,也就不会重复计算次数
+
+* 删除App后重装会重新发起联网授权请求,计算次数
+
+### 如何收费和购买
+
+* 试用APIKey
+  
+  试用APIKey每天可以免费发起<font color=red size=4>5次</font>联网授权请求,如果在不删除App的情况,您每天可以授权5台设备体验试用,超过5次后会报`DAILY_QUOTA_EXCEEDED`错误
+  
+* 正式APIKey
+  价格和购买链接 <https://www.faceplusplus.com.cn/purchase-licenses-v3/>
+  
+  ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15281703512457.jpg)
+
+
+### 试用APIKey如何转为正式的APIKey
+
+1. 提前购买好次数包
+ 
+2. 在项目中使用正式的APIKey
+
+3. 项目中授权有效期填写为365天
+
+### 重新创建试用APIKey是否可以继续试用
+
+不可以继续试用,如果想继续体验可以等到明天,或者转为正式的APIKey并购买次数
+
+### 购买的次数包是否可以跨平台使用
+
+不可以的,比如您购买时选择的是iOS平台,那么只能在iOS平台上使用,在Android平台上则不能授权成功.如果需要在多个平台使用,建议每个平台都购买一定的次数包
+
+## 常见的报错信息以及解决办法
+
+### 编译报错信息如下：
+
+![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15281798857421.jpg)
+
+原因及解决方案:
+
+SDK不支持模拟器运行，请用真机调试运行
+
+### 报错信息: AUTHENTICATION_ERROR
+
+原因及解决方案:
+
+APIKey或者APISecret不正确，请按照下图方式拷贝：
+
   ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14966338280725.jpg)
 
  ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/14966420888751.jpg)
 
-##### 问题三： 报错信息如下： 
-报错信息：`BUNDLE_NOT_EXIST`
+### 报错信息: LICENSE_NOT_FOUND
 
-```
-解决方案：这个报错原因是因为项目（Demo）的bunldeID和官网的不一致或者没有在官网填写bundleID，请按照之前的步骤添加bundleID
-```
-##### 问题四：报错信息如下： 
-报错信息：`DAILY_QUOTA_EXCEEDED`
+原因及解决方案:
 
-```
-解决方案：这个报错原因是试用的apikey每天只有5次授权，您已经超过5次授权了，请删掉并重新创建一个试用apikey，如何计算一次授权，看本文末尾。
-```
+授权日期没有填写正确,试用APIKey只能填写`1`,正式APIKey只能填写`365`
 
-##### 其他错误信息:
-![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15117535552946.jpg)
+![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15281675890224.jpg)
 
-#### 正式APIKey和试用的APIKey的区别
+### 报错信息: INSUFFICIENT_BALANCE
 
-* 试用版apikey免费，仅供测试使用，每天仅可授权5次，每次有效期只能为 1 天，超过5次授权后会报`DAILY_QUOTA_EXCEEDED`错误，解决办法就是删掉试用apikey并重新创建一个试用apikey。
-    
-* 正式版apikey是付费的，需要先购买次数包然后使用，次数包用完后则联网授权会不成功，正式apikey授权时间365天，代码中的授权时间也要对应，修改如下：
- ![](https://github.com/FacePlusPlus/Document-Resource/raw/master/MegviiFacepp/img/iOS_OnlineAuth_CN/15117649604662.jpg)
+原因及解决方案:
+当前账户的次数包已经用完了,建议购买次数包之后继续使用,购买链接如下,注意平台<iOS & Andriod>的选择: <https://www.faceplusplus.com.cn/purchase-licenses-v3/>
 
-#### 怎么计算一次授权
-所谓一次授权表示调用了授权接口并且调用成功（失败不计算次数），授权成功后，本地会有缓存，则在有效期内（试用版1天，正式版365天）不会再次发起授权请求，删除后重新安装会再次发起联网授权请求，扣除一次授权次数。例如，您用试用的apikey，不删除重装，那么是可以一直试用的。如果删了一次又重新安装，那么计算为2次授权，依然可用。如果你删了5次，第6次安装就会授权失败，解决办法就是删掉试用apikey并重新创建一个试用apikey。
+### 报错信息: DAILY_QUOTA_EXCEEDED
 
-#### 如何收费
-* 试用版：每天可以免费授权5次
-* 正式版：使用正式版请提前购买好授权次数包[点击->购买人脸关键点SDK](https://www.faceplusplus.com.cn/purchase-licenses/)
+原因及解决方案:
+
+报错原因：试用的apikey每天只有5次授权，您已经超过5次授权了
+
+解决方案: 如果想继续体验可以等到明天,或者转为正式的APIKey并购买次数
+
+### 其他错误信息:
+
+其他联网授权错误信息可以参考文档 <https://console.faceplusplus.com.cn/documents/23729623>
   
-#### 技术支持
-```
-如果集成中有任何问题，请加群获取技术支持，群号：533372565 如果群满请在https://www.faceplusplus.com.cn/最底部获取最新群号
+## 获取技术支持   
 
-```
+如果集成中有任何问题，请提交工单给技术支持<https://www.faceplusplus.com.cn/contact-us/#tech_support>
 
